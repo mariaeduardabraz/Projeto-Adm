@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  --primary-color: #4CAF50;
+  --secondary-color: rgb(51, 48, 48);
+  --text-color: white;
+  --title-color: #9007a8;
+  --card-bg: #e5b7f5;
+  --border-color: #ddd;
+  --button-color: #b310cf;
+  --button-hover: #9007a8;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.header p {
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.card-container {
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  color: var(--title-color);
+}
+
+.upload-section {
+  text-align: center;
+}
+
+.upload-icon {
+  font-size: 3rem;
+  color: var(--button-color);
+  margin-bottom: 15px;
+}
+
+.upload-section h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.upload-section p {
+  color: #9007a8;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.file-input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.file-input-label {
+  background-color: #f8f9fa;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  font-weight: 500;
+  color: #9007a8;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+.file-name {
+  padding: 0 15px;
+  color: #9007a8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-grow: 1;
+}
+
+.extract-button {
+  width: 100%;
+  background-color: var(--button-color);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.extract-button:hover:not(:disabled) {
+  background-color: var(--button-hover);
+}
+
+.extract-button:disabled {
+  background-color: #472f4b;
+  cursor: not-allowed;
+}
+
+.result-section {
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  margin-top: 30px;
+  color: var(--title-color);
+}
+
+.result-section h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.tabs {
+  display: none; 
+}
+
+.json-container {
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.json-header {
+  background-color: #f8f9fa;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.json-title {
+  font-weight: 500;
+  color: #495057;
+}
+
+.copy-button {
+  background-color: transparent;
+  border: none;
+  color: var(--button-color);
+  cursor: pointer;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+}
+
+.copy-button svg {
+  margin-right: 5px;
+}
+
+pre {
+  margin: 0;
+  padding: 15px;
+  overflow: auto;
+}
+
+.footer-text {
+  font-size: 0.8rem;
+  color: #6e6e6e;
+  margin-top: 15px;
+  text-align: center;
+}
